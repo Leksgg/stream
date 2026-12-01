@@ -1,7 +1,7 @@
 {
  "_nota": "Registro de códigos de DBD. Lo escribe import_codes.py; a mano solo se rellena `es` (premio en español).",
  "origen": "https://nightlight.gg/codes",
- "actualizado": "2026-11-23",
+ "actualizado": "2026-12-01",
  "codigos": [
   {
    "code": "NOTTODAY",
@@ -201,6 +201,14 @@
    "kind": "permanent",
    "added": "2024-06-12",
    "expires": null,
+   "expired": false
+  },
+  {
+   "code": "HARTSHORNE",
+   "reward": "Bunny Ride Charm",
+   "kind": "limited",
+   "added": null,
+   "expires": "2027-01-27",
    "expired": false
   }
  ]
