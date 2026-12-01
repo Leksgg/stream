@@ -135,7 +135,6 @@ test('GET /dbd/codigos lista los códigos activos, permanentes y caducados', asy
   expect(active).toMatch(/^Códigos de DBD activos: /);
   expect(active).toContain('DIABLO (');
   expect(active).toContain('hasta 25 nov');
-  expect(active).toContain('ROADTRIP (Dark Bomber Torso for Shane Wiigwaas, hasta 1 oct 2027)');
   expect(active).toContain('200k puntos de sangre');
   expect(active).not.toContain('MACHETE');
   expect(active).toContain('!codigos permanentes');
@@ -151,5 +150,6 @@ test('GET /dbd/codigos lista los códigos activos, permanentes y caducados', asy
   // Un código con la fecha pasada cuenta como caducado aunque la fuente aún no lo marque.
   const later = await (await request.get('/dbd/codigos?hoy=2026-11-26')).text();
   expect(later).not.toContain('DIABLO');
+  expect(later).toContain('ROADTRIP (Dark Bomber Torso for Shane Wiigwaas, hasta 1 oct 2027)');
   expect(await (await request.get('/dbd/codigos?hoy=2026-11-26&q=diablo')).text()).toContain('caducó el 25 nov');
 });
