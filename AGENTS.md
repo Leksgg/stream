@@ -5,7 +5,7 @@ Este archivo dice dónde están las normas y qué hace falta para trabajar en el
 ## Antes de trabajar
 
 1. **Reglas**: lee `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/01 Reglas/Reglas obligatorias.md`. Se cumplen todas y se citan por su ID (T-04, R-10…). Método de trabajo en un repo: `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/01 Reglas/Metodología de trabajo en repositorios.md`.
-2. **Proyecto**: lee `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/02 Proyectos/Streaming/Stream Resources/Stream Resources.md`: estado, enlaces y reglas del proyecto (STR-01 y STR-02). Decisiones, historial y documentación en su carpeta `Docs\`.
+2. **Proyecto**: lee `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/02 Proyectos/Streaming/Stream Resources/Stream Resources.md`: estado, enlaces y reglas del proyecto (STR-01 y STR-02). Decisiones, historial y documentación en su carpeta `Docs/`.
 3. **Documentación de assets y endpoints**: en `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/02 Proyectos/Streaming/Stream Resources/Docs/Repo/`. Si cambias assets o endpoints, actualiza esas notas.
 4. **Skills**: si creas o cambias una skill, lee `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/00 Sistema/Índice de skills.md`.
 5. **Documentación**: se escribe en el vault, en la carpeta del proyecto (V-01). En el repo solo va el `README.md` técnico. Una tarea de varias sesiones tiene su nota de actividad en `/run/media/Leks/Archivos General/Proyectos GitHub/LksVault/03 Diario/Actividades/`.
@@ -28,7 +28,7 @@ npm run test:e2e          # E2E con Playwright (levanta wrangler dev en :8821)
 npm run test:e2e:report   # reporte HTML del último run
 ```
 
-Verificación mínima (R-10): el endpoint u overlay tocado responde en `npx wrangler dev` y pasan los E2E de lo tocado. La suite completa (`npm run test:e2e`) se pasa antes de fusionar en `main`, que despliega producción (R-13).
+Verificación mínima (R-10): el endpoint u overlay tocado responde en `npx wrangler dev` y pasan los E2E de lo tocado. La suite completa (`npm run test:e2e`) se pasa antes de subir `main`: cada push a `main` despliega producción (R-13). Se trabaja solo en `main` (R-14).
 
 ## Lo que no hay que romper
 
