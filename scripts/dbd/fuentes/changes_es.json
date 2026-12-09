@@ -233,5 +233,10 @@
 "WindowsOfOpportunity": [
 "rework",
 "Solo ventanas: ves sus auras a menos de 24 m y saltas ventanas un 10 % más rápido. Recarga de 40/35/30 s"
+],
+"Best_Gift_Ever": [
+"valores",
+"Linterna: el cegado de 2 s solo se activa al aturdir al asesino con un palé (antes, con cualquier aturdimiento, como Golpe decisivo o Cara a cara)",
+"10.3.1"
 ]
 }

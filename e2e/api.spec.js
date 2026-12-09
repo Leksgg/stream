@@ -39,6 +39,9 @@ test('GET /dbd/perk y /dbd/pj responden texto para el chat', async ({ request })
   const recent = await (await request.get('/dbd/perk?q=murmullos')).text();
   expect(recent).toContain('7 % de Celeridad');
   expect(recent).toContain('[cambió en 10.3.0]');
+  const gift = await (await request.get('/dbd/perk?q=mejor regalo')).text();
+  expect(gift).toContain('con un palé');
+  expect(gift).toContain('[cambió en 10.3.1]');
   expect(await (await request.get('/dbd/perk?q=kill spree')).text()).toContain('12/16/20');
   const kill = await (await request.get('/dbd/perk?q=oleada')).text();
   expect(kill).toMatch(/^Oleada de asesinatos \(Terrifier\): /);

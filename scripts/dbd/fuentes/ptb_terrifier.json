@@ -1,5 +1,5 @@
 {
- "_nota": "Capítulo Terrifier (10.3.0: Terrifier y Sienna Shaw), a mano desde las notas oficiales de salida del 2026-11-24 (inglés) y desde capturas del juego en español (nombres y textos). Misma forma que dl/*.json (es y en). El generador solo los usa si tricky aún no trae ese id; cuando tricky tenga la 10.3.0, borrar este archivo.",
+ "_nota": "Capítulo Terrifier (10.3.0: Terrifier y Sienna Shaw), a mano desde las notas oficiales de salida del 2026-11-24 (inglés) y desde capturas del juego en español (nombres y textos). Misma forma que dl/*.json (es y en). El generador solo los usa si tricky aún no trae ese id; cuando tricky tenga la 10.3.0, borrar este archivo. 10.3.1 (2026-12-01): la linterna de El mejor regalo del mundo solo ciega con el aturdimiento por palé; texto propio a partir de timesaver.gg y theclick.gg, sin las notas oficiales.",
  "perks": {
   "Laughingstock": {
    "es": {
@@ -186,7 +186,7 @@
     "teachable": 40,
     "image": "T_UI_iconsPerks_BestGiftEver",
     "name": "El mejor regalo del mundo",
-    "description": "Al comienzo de la partida, obtienes 4/5/6 distintivos.<br><br>La primera vez que sueltes un objeto de cada tipo, gastas 1 distintivo y el objeto que hayas soltado se consume. Después, dependiendo del tipo de objeto:<ul><li>Linterna: cada vez que aturdas al asesino, también quedará cegado durante 2 segundos.</li><li>Vial de niebla: cada vez que realices un salto rápido, tus marcas de arañazos desaparecerán un 50 % más rápido durante 5 segundos.</li><li>Llave: podrás rebuscar 1 vez más en cada cofre.</li><li>Mapa: las auras que veas durante un tiempo permanecerán visibles 1 segundo más.</li><li>Botiquín: mientras cures a otro superviviente, también obtendrás progreso de curación a un 25 % de velocidad.</li><li>Caja de herramientas: verás las auras de los 3 generadores más cercanos entre sí.</li></ul>"
+    "description": "Al comienzo de la partida, obtienes 4/5/6 distintivos.<br><br>La primera vez que sueltes un objeto de cada tipo, gastas 1 distintivo y el objeto que hayas soltado se consume. Después, dependiendo del tipo de objeto:<ul><li>Linterna: cada vez que aturdas al asesino con un palé, también quedará cegado durante 2 segundos.</li><li>Vial de niebla: cada vez que realices un salto rápido, tus marcas de arañazos desaparecerán un 50 % más rápido durante 5 segundos.</li><li>Llave: podrás rebuscar 1 vez más en cada cofre.</li><li>Mapa: las auras que veas durante un tiempo permanecerán visibles 1 segundo más.</li><li>Botiquín: mientras cures a otro superviviente, también obtendrás progreso de curación a un 25 % de velocidad.</li><li>Caja de herramientas: verás las auras de los 3 generadores más cercanos entre sí.</li></ul>"
    },
    "en": {
     "categories": [],
@@ -202,7 +202,7 @@
     "teachable": 40,
     "image": "T_UI_iconsPerks_BestGiftEver",
     "name": "Best Gift Ever",
-    "description": "At the start of the trial, you earn 4/5/6 Tokens.<br>The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:<ul><li>Flashlight: whenever you stun the Killer, they are also blinded for 2s.</li><li>Fog Vial: whenever you fast-vault, for 5s, your scratch marks disappear 50% faster.</li><li>Key: you gain +1 rummage on each chest.</li><li>Map: Auras you see for a duration last +1s.</li><li>Medkit: while healing another Survivor, you also gain healing progress at 25% speed.</li><li>Toolbox: you see the Auras of the 3 Generators closest to each other.</li></ul>"
+    "description": "At the start of the trial, you earn 4/5/6 Tokens.<br>The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:<ul><li>Flashlight: whenever you pallet-stun the Killer, they are also blinded for 2s.</li><li>Fog Vial: whenever you fast-vault, for 5s, your scratch marks disappear 50% faster.</li><li>Key: you gain +1 rummage on each chest.</li><li>Map: Auras you see for a duration last +1s.</li><li>Medkit: while healing another Survivor, you also gain healing progress at 25% speed.</li><li>Toolbox: you see the Auras of the 3 Generators closest to each other.</li></ul>"
    }
   }
  },
