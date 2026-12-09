@@ -152,4 +152,8 @@ test('GET /dbd/codigos lista los códigos activos, permanentes y caducados', asy
   expect(later).not.toContain('DIABLO');
   expect(later).toContain('ROADTRIP (Dark Bomber Torso for Shane Wiigwaas, hasta 1 oct 2027)');
   expect(await (await request.get('/dbd/codigos?hoy=2026-11-26&q=diablo')).text()).toContain('caducó el 25 nov');
+
+  const december = await (await request.get('/dbd/codigos?hoy=2026-12-09')).text();
+  expect(december).toContain('SANTACLOWNBNR (');
+  expect(await (await request.get('/dbd/codigos?hoy=2027-01-01&q=santaclownbnr')).text()).toContain('caducó el 31 dic');
 });

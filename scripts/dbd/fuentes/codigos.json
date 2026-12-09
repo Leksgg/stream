@@ -1,8 +1,16 @@
 {
  "_nota": "Registro de códigos de DBD. Lo escribe import_codes.py; a mano solo se rellena `es` (premio en español).",
  "origen": "https://nightlight.gg/codes",
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-09",
  "codigos": [
+  {
+   "code": "SANTACLOWNBNR",
+   "reward": "Santa's Best Effort Banner",
+   "kind": "limited",
+   "added": "2026-12-08",
+   "expires": "2026-12-31",
+   "expired": false
+  },
   {
    "code": "NOTTODAY",
    "reward": "Spiked Bat Charm",
