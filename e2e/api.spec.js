@@ -159,4 +159,8 @@ test('GET /dbd/codigos lista los códigos activos, permanentes y caducados', asy
   const december = await (await request.get('/dbd/codigos?hoy=2026-12-09')).text();
   expect(december).toContain('SANTACLOWNBNR (');
   expect(await (await request.get('/dbd/codigos?hoy=2027-01-01&q=santaclownbnr')).text()).toContain('caducó el 31 dic');
+
+  expect(await (await request.get('/dbd/codigos?hoy=2026-12-12')).text()).toContain('SCOOBY');
+  expect(await (await request.get('/dbd/codigos?hoy=2026-12-12&q=scooby')).text()).toContain('activo hasta el 11 ene');
+  expect(await (await request.get('/dbd/codigos?hoy=2027-01-12&q=scooby')).text()).toContain('caducó el 11 ene');
 });

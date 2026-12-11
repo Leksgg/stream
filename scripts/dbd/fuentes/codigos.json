@@ -1,8 +1,16 @@
 {
  "_nota": "Registro de códigos de DBD. Lo escribe import_codes.py; a mano solo se rellena `es` (premio en español).",
  "origen": "https://nightlight.gg/codes",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-12",
  "codigos": [
+  {
+   "code": "SCOOBY",
+   "reward": "Scooby's Dog Collar & Scooby Snacks",
+   "kind": "limited",
+   "added": null,
+   "expires": "2027-01-11",
+   "expired": false
+  },
   {
    "code": "SANTACLOWNBNR",
    "reward": "Santa's Best Effort Banner",
